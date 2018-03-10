@@ -6,3 +6,9 @@ The following instructions detail how to install ROOT 6 with an external Anacond
 
 From a fresh Ubuntu 18 install download the following programs.
 
+Name	Link	Info
+Root	https://root.cern.ch/content/release-60806	Source
+Anaconda	https://www.anaconda.com/download/#linux	64-Bit (x86) Installer
+PyCharm	https://www.jetbrains.com/pycharm/download/#section=windows	Choose community edition
+
+
