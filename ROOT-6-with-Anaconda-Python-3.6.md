@@ -1,6 +1,6 @@
 The following instructions detail how to install ROOT 6 with an external Anaconda Python 3.6 library. The operating system being used for this installation is Ubuntu 18.
 
-From a fresh Ubuntu 18 install download the following programs.
+From a fresh Ubuntu 18 install, download the following programs.
 
 [Cern Root 6: ](https://root.cern.ch/content/release-60806) || Download the Source
 
