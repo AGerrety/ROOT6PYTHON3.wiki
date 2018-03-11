@@ -33,7 +33,7 @@ The following steps detail how root was installed on the SOC computer Columbia u
 | tar -xzf Root_v6.08.06.source.tar.gz  | Un-tar the root download  |
 | cd root-6.08.06| Navigate to the un-tared root directory|
 | ./configure enable-python –with-python=/home/_PCNAME_/anaconda3/bin/python3.6 –with-python-incdir=/home/_PCNAME_/anaconda3/include/python3.6m –with-python-libdir=/home/_PCNAME_/lib --all| This configures the root build to use the external python, python library, and the included header files|
-| gedit config.status | You should see the command that you executed above included in the status|
+| gedit config.status | You should see the command that you executed above included in the status, this should be a check, save once confirmed|
 | cd| Navigate to your home directory|
 | mkdir root6| Make a build directory named root6 |
 | cd root6 | Navigates to the root6 directory |
